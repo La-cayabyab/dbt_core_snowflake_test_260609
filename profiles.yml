@@ -1,0 +1,12 @@
+dbt_core_snowflake_test:
+  target: prod
+  outputs:
+    prod:
+      type: snowflake
+      account: ACCOUNT            # ignored under native (dbt-on-Snowflake) execution
+      user: DBT_SERVICE_ACCOUNT   # ignored under native execution
+      role: ACCOUNTADMIN
+      database: dbt_la_db
+      schema: dbt_la_schema
+      warehouse: DBT_WH
+      threads: 4

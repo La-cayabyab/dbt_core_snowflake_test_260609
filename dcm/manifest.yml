@@ -1,0 +1,8 @@
+manifest_version: 2
+type: DCM_PROJECT
+default_target: TEST
+targets:
+  TEST:
+    account_identifier: ENVEZIS-WWB78868
+    project_name: dbt_la_db.dbt_la_schema.dbt_test_dcm
+    project_owner: ACCOUNTADMIN #the role that owns DCM objects

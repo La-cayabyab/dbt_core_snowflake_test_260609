@@ -1,0 +1,13 @@
+name: 'dbt_core_snowflake_test'
+version: '2.0.0'
+profile: 'dbt_core_snowflake_test'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  dbt_core_snowflake_test:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: view
