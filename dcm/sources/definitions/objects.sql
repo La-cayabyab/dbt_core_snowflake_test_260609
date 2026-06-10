@@ -4,5 +4,5 @@
 
 DEFINE TASK dbt_la_db.dbt_la_schema.run_dbt
   WAREHOUSE = DBT_WH
-  SCHEDULE = 'USING CRON 0 6 * * * UTC'
+  SCHEDULE = 'USING CRON */30 * * * * UTC'
 AS EXECUTE DBT PROJECT dbt_la_db.dbt_la_schema.dbt_core_snowflake_test ARGS='build --target prod';
